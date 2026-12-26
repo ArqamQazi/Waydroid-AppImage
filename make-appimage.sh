@@ -7,7 +7,6 @@ VERSION=$(pacman -Q waydroid | awk '{print $2; exit}') # example command to get 
 export ARCH VERSION
 export OUTPATH=./dist
 export ADD_HOOKS="self-updater.hook"
-export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
 export DESKTOP=/usr/share/applications/Waydroid.desktop
 export DEPLOY_PYTHON=1
 
